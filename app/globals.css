@@ -1,0 +1,54 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --background: 210 40% 98%;
+  --foreground: 222 47% 11%;
+  --card: 0 0% 100%;
+  --card-foreground: 222 47% 11%;
+  --muted: 215 20% 95%;
+  --muted-foreground: 215 16% 40%;
+  --border: 214 18% 88%;
+  --input: 214 18% 88%;
+  --ring: 35 100% 50%;
+}
+
+* {
+  @apply border-border;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  @apply bg-soft text-foreground antialiased;
+  background-image:
+    radial-gradient(circle at top left, rgba(255, 153, 0, 0.10), transparent 24%),
+    radial-gradient(circle at top right, rgba(15, 23, 42, 0.08), transparent 30%),
+    linear-gradient(180deg, #f8fafc 0%, #f8fafc 100%);
+}
+
+a {
+  @apply transition-colors;
+}
+
+.glass-panel {
+  @apply border border-white/60 bg-white/75 shadow-soft backdrop-blur-xl;
+}
+
+.noise-overlay::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  opacity: 0.06;
+  background-image:
+    radial-gradient(circle at 1px 1px, rgba(15, 23, 42, 0.45) 1px, transparent 0);
+  background-size: 24px 24px;
+}
+
+.metric-gradient {
+  background: linear-gradient(135deg, rgba(255, 153, 0, 0.16), rgba(255, 255, 255, 0.92));
+}
