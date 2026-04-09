@@ -12,7 +12,7 @@ export default async function ResearchPage({
   const query = params.query?.trim() || "";
   const marketplace = params.marketplace || "US";
 
-  let products = [];
+  let products: import("@/types/product").ProductResearchItem[] = [];
 
   if (query) {
     products = await searchProducts({
